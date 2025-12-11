@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Number Guide — Safe Options for Secondary Numbers</title>
+  <style>
+    :root{--bg:#0f172a;--card:#0b1220;--muted:#94a3b8;--accent:#60a5fa}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:#e6eef8;background:linear-gradient(180deg,#071027 0%,#071228 100%);margin:0;padding:24px}
+    .container{max-width:980px;margin:0 auto}
+    header{display:flex;align-items:center;gap:16px}
+    h1{margin:0;font-size:26px}
+    p.lead{color:var(--muted);margin:8px 0 24px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .card p{margin:0 0 12px;color:var(--muted);line-height:1.45}
+    a.button{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;background:var(--accent);color:#07203a;font-weight:600}
+    .disclaimer{background:#111827;color:#ffefef;border-left:4px solid #f97316;padding:12px;border-radius:8px;margin-top:16px}
+    footer{color:var(--muted);font-size:13px;margin-top:20px}
+    .tag{display:inline-block;padding:6px 8px;background:#061229;border-radius:999px;border:1px solid rgba(255,255,255,0.02);font-size:12px;color:var(--muted)}
+    .actions{display:flex;gap:8px;flex-wrap:wrap}
+    @media (max-width:460px){h1{font-size:20px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Privacy Number Guide</h1>
+        <div class="tag">Legal · Privacy · Recommended</div>
+      </div>
+    </header>
+    <p class="lead">A compact guide to using secondary/virtual phone numbers for privacy when signing up for services. Includes trusted paid &amp; free options and an important legal &amp; safety disclaimer.</p>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Recommended — Free / Freemium</h3>
+        <p>Good starting options if you want a free secondary number for low-risk signups or to keep your personal number private. These may be VoIP and sometimes blocked by platforms.</p>
+        <div class="actions">
+          <a class="button" href="https://www.textnow.com/" target="_blank" rel="noopener">TextNow</a>
+          <a class="button" href="https://voice.google.com/" target="_blank" rel="noopener">Google Voice</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Recommended — Paid / Reliable</h3>
+        <p>Paid virtual numbers are far more reliable for receiving OTPs and account verification. Use these if you need long-term access.</p>
+        <div class="actions">
+          <a class="button" href="https://hushed.com/" target="_blank" rel="noopener">Hushed</a>
+          <a class="button" href="https://www.skype.com/en/features/online-number/" target="_blank" rel="noopener">Skype Number</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Developer / Testing Tools</h3>
+        <p>If you are a developer and need to test SMS flows, use authorized testing tools or SMS APIs — not public disposable numbers.</p>
+        <div class="actions">
+          <a class="button" href="https://www.twilio.com/" target="_blank" rel="noopener">Twilio</a>
+          <a class="button" href="https://www.plivo.com/" target="_blank" rel="noopener">Plivo</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Paid Virtual Number Marketplaces</h3>
+        <p>These provide short-term rented numbers that are more likely to work with OTP. They are paid services and intended for legitimate uses.</p>
+        <div class="actions">
+          <a class="button" href="https://grizzlysms.com/" target="_blank" rel="noopener">Grizzly SMS</a>
+          <a class="button" href="https://legitsms.com/" target="_blank" rel="noopener">LegitSMS</a>
+        </div>
+      </article>
+    </section>
+
+    <section style="margin-top:20px" class="card">
+      <h3>Important Safety &amp; Legal Disclaimer</h3>
+      <div class="disclaimer">
+        <p><strong>Do not</strong> use secondary numbers to impersonate others, bypass security for accounts you do not own, commit fraud, or violate terms of service. The options listed here are intended for privacy, legitimate testing, and lawful use only. Using disposable/public numbers to receive other people's OTPs or to take over accounts is illegal in many places.</p>
+      </div>
+    </section>
+
+    <section style="margin-top:18px" class="card">
+      <h3>Quick How-To</h3>
+      <ol style="color:var(--muted);line-height:1.6">
+        <li>Create an account with the provider of your choice.</li>
+        <li>Choose a number and verify ownership (some providers may require ID or payment).</li>
+        <li>Use the number for signups that allow virtual/VoIP numbers. If an OTP fails, try a paid/rented number instead of a free public one.</li>
+      </ol>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>Made for privacy-aware signups. Reach out to request changes.</div>
+        <div style="color:var(--muted)">Last updated: Dec 11, 2025</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
